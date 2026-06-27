@@ -1,0 +1,11 @@
+{
+  "venvPath": "src/backend",
+  "venv": ".venv",
+  "include": ["src/backend"],
+  "executionEnvironments": [
+    {
+      "root": "src/backend",
+      "extraPaths": ["src/backend"]
+    }
+  ]
+}

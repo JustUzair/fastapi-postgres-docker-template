@@ -6,6 +6,7 @@ FastAPI starter template with:
 - Docker Compose for app and PostgreSQL
 - pgAdmin for local DB inspection
 - SQLModel for simple ORM-backed experiments
+- `psycopg[binary]` as the PostgreSQL driver for the default SQLAlchemy URL
 
 ## Start
 

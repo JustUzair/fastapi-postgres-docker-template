@@ -53,6 +53,7 @@ This is intentionally a small-app starter, not a large production framework.
 - The FastAPI app entrypoint is `src/backend/main.py`.
 - SQLModel engine/session setup lives in `src/backend/db/db.py`.
 - Initial models live in `src/backend/db/models.py`.
+- The default database URL expects the `psycopg` driver via `psycopg[binary]`.
 
 ### Containers
 
@@ -68,7 +69,7 @@ This is intentionally a small-app starter, not a large production framework.
 
 - `.env.example` is the template source.
 - `.env.local` is the machine-local file and should not be committed.
-- The backend reads `DATABASE_URL`.
+- The backend reads `DATABASE_URL`, which defaults to `postgresql+psycopg://...`.
 - PostgreSQL reads `POSTGRES_DB`, `POSTGRES_USER`, `POSTGRES_PASSWORD`, and `POSTGRES_PORT`.
 - pgAdmin reads `PGADMIN_EMAIL`, `PGADMIN_PASSWORD`, and `PGADMIN_PORT`.
 
